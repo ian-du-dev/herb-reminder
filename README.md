@@ -4,7 +4,7 @@ A Python program that sends a ntfy push notification when you need to bring plan
 
 # How to Use
 
-Create a ntfy topic at [ntfy.sh](ntfy.sh).
+Create a ntfy topic at [ntfy.sh](https://ntfy.sh).
 
 Add your location and your ntfy topic into the .env file.
 
